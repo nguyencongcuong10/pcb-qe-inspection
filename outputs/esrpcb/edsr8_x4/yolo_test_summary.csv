@@ -1,0 +1,2 @@
+weights,data,split,imgsz,precision,recall,mAP50,mAP50_95
+runs\baseline\train_hr\weights\best.pt,data\processed\edsr8_x4\data.yaml,test,608,0.89756,0.85729,0.88199,0.47153

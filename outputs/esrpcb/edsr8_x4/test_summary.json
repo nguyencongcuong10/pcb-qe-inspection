@@ -1,0 +1,15 @@
+{
+  "model": "EDSR-8",
+  "lr_variant": "lr_x4",
+  "best_epoch": 58,
+  "params": 926723,
+  "num_images": 696,
+  "bicubic_psnr": 33.7095,
+  "bicubic_ssim": 0.87951,
+  "edsr_psnr": 35.2702,
+  "edsr_ssim": 0.91182,
+  "delta_psnr": 1.5607,
+  "delta_ssim": 0.03231,
+  "avg_infer_ms": 14.69,
+  "data_yaml": "C:\\Users\\admin\\pcb-qe-inspection\\data\\processed\\edsr8_x4\\data.yaml"
+}

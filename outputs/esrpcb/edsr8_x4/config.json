@@ -1,0 +1,22 @@
+{
+  "data_root": "data\\processed",
+  "lr_variant": "lr_x4",
+  "scale": 4,
+  "n_feats": 64,
+  "n_blocks": 8,
+  "lr_patch_size": 64,
+  "epochs": 60,
+  "batch_size": 16,
+  "lr": 0.0002,
+  "num_workers": 4,
+  "val_every": 2,
+  "out_dir": "outputs\\esrpcb\\edsr8_x4",
+  "export_dir": "data\\processed\\edsr8_x4",
+  "ref_yaml": "configs\\pcb_hr.yaml",
+  "resume": "",
+  "eval_only": false,
+  "seed": 42,
+  "params": 926723,
+  "bicubic_val_psnr": 33.2753,
+  "bicubic_val_ssim": 0.86887
+}

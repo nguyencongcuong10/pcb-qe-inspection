@@ -1,0 +1,10 @@
+{
+  "weights": "runs\\baseline\\train_hr\\weights\\best.pt",
+  "data": "data\\processed\\bicubic_x4\\data.yaml",
+  "split": "test",
+  "imgsz": 608,
+  "precision": 0.88163,
+  "recall": 0.66183,
+  "mAP50": 0.71368,
+  "mAP50_95": 0.36244
+}

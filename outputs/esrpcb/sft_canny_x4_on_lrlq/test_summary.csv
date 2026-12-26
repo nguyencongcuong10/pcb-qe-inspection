@@ -1,0 +1,2 @@
+run_name,split,lr_variant,edge_fusion,edge_mode,use_aux_edge,num_images,params,bicubic_psnr,bicubic_ssim,esrpcb_psnr,esrpcb_ssim,delta_psnr,delta_ssim,avg_infer_ms
+sft_canny_x4,test,lrlq_qf40,sft,canny,True,696,1005924,29.7087,0.75471,29.9418,0.77502,0.2331,0.02032,16.01

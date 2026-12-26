@@ -1,0 +1,2 @@
+weights,data,split,imgsz,precision,recall,mAP50,mAP50_95
+runs\baseline\train_hr\weights\best.pt,data\processed\bicubic_x4\data.yaml,test,608,0.88163,0.66183,0.71368,0.36244

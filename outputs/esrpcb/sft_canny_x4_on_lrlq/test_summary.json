@@ -1,0 +1,17 @@
+{
+  "run_name": "sft_canny_x4",
+  "split": "test",
+  "lr_variant": "lrlq_qf40",
+  "edge_fusion": "sft",
+  "edge_mode": "canny",
+  "use_aux_edge": true,
+  "num_images": 696,
+  "params": 1005924,
+  "bicubic_psnr": 29.7087,
+  "bicubic_ssim": 0.75471,
+  "esrpcb_psnr": 29.9418,
+  "esrpcb_ssim": 0.77502,
+  "delta_psnr": 0.2331,
+  "delta_ssim": 0.02032,
+  "avg_infer_ms": 16.01
+}

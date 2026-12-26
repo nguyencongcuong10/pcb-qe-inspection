@@ -1,0 +1,2 @@
+model,lr_variant,best_epoch,params,num_images,bicubic_psnr,bicubic_ssim,edsr_psnr,edsr_ssim,delta_psnr,delta_ssim,avg_infer_ms,data_yaml
+EDSR-8,lr_x4,58,926723,696,33.7095,0.87951,35.2702,0.91182,1.5607,0.03231,14.69,C:\Users\admin\pcb-qe-inspection\data\processed\edsr8_x4\data.yaml
