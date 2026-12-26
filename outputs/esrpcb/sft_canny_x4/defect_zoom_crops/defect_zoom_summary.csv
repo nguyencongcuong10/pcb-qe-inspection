@@ -1,0 +1,7 @@
+class_id,class_name,stem,crop_box,full_delta_psnr,bic_crop_psnr,sr_crop_psnr,delta_crop_psnr,file
+0,missing_hole,12_missing_hole_04_c03,"[0,416,192,608]",2.3228,31.925,34.1616,2.2367,zoom_0_missing_hole_12_missing_hole_04_c03.png
+1,mouse_bite,12_mouse_bite_10_c04,"[220,98,412,290]",2.6952,34.5019,36.5379,2.036,zoom_1_mouse_bite_12_mouse_bite_10_c04.png
+2,open_circuit,12_open_circuit_07_c09,"[381,0,573,192]",3.1148,36.5101,40.1549,3.6448,zoom_2_open_circuit_12_open_circuit_07_c09.png
+3,short,06_short_04_c06,"[0,27,165,192]",2.3229,33.7836,35.6698,1.8861,zoom_3_short_06_short_04_c06.png
+4,spur,01_spur_16_c01,"[451,94,595,238]",3.1266,29.1003,31.945,2.8447,zoom_4_spur_01_spur_16_c01.png
+5,spurious_copper,01_spurious_copper_07_c01,"[114,180,306,372]",2.9197,29.1809,31.8021,2.6211,zoom_5_spurious_copper_01_spurious_copper_07_c01.png

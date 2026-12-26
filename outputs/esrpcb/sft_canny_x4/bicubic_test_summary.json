@@ -1,0 +1,8 @@
+{
+  "lr_variant": "lr_x4",
+  "num_images": 696,
+  "bicubic_psnr": 33.7095,
+  "bicubic_ssim": 0.87951,
+  "labels_copied": 696,
+  "data_yaml": "C:\\Users\\admin\\pcb-qe-inspection\\data\\processed\\bicubic_x4\\data.yaml"
+}
